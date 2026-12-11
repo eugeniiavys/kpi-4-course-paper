@@ -1,0 +1,268 @@
+{
+ "id": "3eac5492-04ad-4eb1-9338-ceac49c35c6b",
+ "title": "Тиха галерея і замок",
+ "atmosphereText": "Неспішна прогулянка від тихої галереї до старого замку, де романтика відчувається в кожному кроці. Ідеально для пари, яка любить мистецтво та історичні місця.",
+ "startAt": "2026-12-12T10:00:00Z",
+ "start": {
+  "lat": 50.474255212361655,
+  "lng": 30.494926123985223
+ },
+ "totalMinutes": 263,
+ "totalCostUah": 1000,
+ "totalWalkMinutes": 33,
+ "totalWalkMeters": 2755,
+ "routingIsApproximate": false,
+ "isSaved": false,
+ "isMine": false,
+ "publicSlug": null,
+ "isInCatalog": false,
+ "params": {
+  "company": "Couple",
+  "interest": "Culture",
+  "atmosphere": "Romantic",
+  "budgetPerPerson": 1500,
+  "durationHours": 4,
+  "wantEvent": "Any",
+  "startLat": 50.474255212361655,
+  "startLng": 30.494926123985223,
+  "startDistrictCode": "podilskyi",
+  "startAt": "2026-12-12T10:00:00Z"
+ },
+ "points": [
+  {
+   "id": "af254f99-2145-47eb-ac20-eab2d146a08a",
+   "position": 0,
+   "arriveAt": "2026-12-12T10:17:38.9Z",
+   "stayMinutes": 60,
+   "walkMinutesFromPrev": 18,
+   "walkMetersFromPrev": 1471,
+   "estCostUah": 0,
+   "isFixedTime": false,
+   "place": {
+    "kind": "location",
+    "id": "2da6813d-064b-41be-8940-c5f94f9e9375",
+    "locationId": "2da6813d-064b-41be-8940-c5f94f9e9375",
+    "name": "Hanna Stu",
+    "categoryCode": "gallery",
+    "categoryName": "Галерея",
+    "categoryIcon": "image",
+    "address": null,
+    "point": {
+     "lat": 50.4678204,
+     "lng": 30.5107078
+    },
+    "photoUrl": null,
+    "tags": [
+     "quiet",
+     "art"
+    ],
+    "priceLevel": 0,
+    "openingHours": "Mo-Su 10:00-20:00",
+    "sourceUrl": null,
+    "ticketUrl": null,
+    "startsAt": null
+   }
+  },
+  {
+   "id": "1ae09a70-bb3b-4813-9340-8eff2ce71e70",
+   "position": 1,
+   "arriveAt": "2026-12-12T11:23:41Z",
+   "stayMinutes": 90,
+   "walkMinutesFromPrev": 6,
+   "walkMetersFromPrev": 498,
+   "estCostUah": 750,
+   "isFixedTime": false,
+   "place": {
+    "kind": "location",
+    "id": "6c1b2999-f96a-429b-b984-d2d88e7a8bc8",
+    "locationId": "6c1b2999-f96a-429b-b984-d2d88e7a8bc8",
+    "name": "Тісто, сир і тітка Белла",
+    "categoryCode": "restaurant",
+    "categoryName": "Ресторан",
+    "categoryIcon": "utensils",
+    "address": "вул. Верхній Вал, 24",
+    "point": {
+     "lat": 50.4648,
+     "lng": 30.5123
+    },
+    "photoUrl": "/uploads/locations/6c1b2999-f96a-429b-b984-d2d88e7a8bc8/titka_bella_1.jpg",
+    "tags": [
+     "cozy",
+     "with_kids",
+     "romantic",
+     "instagrammable"
+    ],
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 12:00-22:00",
+    "sourceUrl": "https://www.instagram.com/titkabella/",
+    "ticketUrl": null,
+    "startsAt": null
+   }
+  },
+  {
+   "id": "b7984756-c414-4888-b894-97018fbbb731",
+   "position": 2,
+   "arriveAt": "2026-12-12T12:59:10Z",
+   "stayMinutes": 60,
+   "walkMinutesFromPrev": 5,
+   "walkMetersFromPrev": 457,
+   "estCostUah": 250,
+   "isFixedTime": false,
+   "place": {
+    "kind": "location",
+    "id": "76969b1b-33ba-46af-8006-a9a09619d20a",
+    "locationId": "76969b1b-33ba-46af-8006-a9a09619d20a",
+    "name": "Музей фотоілюзій",
+    "categoryCode": "museum",
+    "categoryName": "Музей",
+    "categoryIcon": "building-2",
+    "address": "вул. Петра Сагайдачного, 41",
+    "point": {
+     "lat": 50.4631,
+     "lng": 30.5177
+    },
+    "photoUrl": null,
+    "tags": [
+     "with_kids",
+     "instagrammable",
+     "lively"
+    ],
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 10:00-20:00",
+    "sourceUrl": null,
+    "ticketUrl": null,
+    "startsAt": null
+   }
+  },
+  {
+   "id": "f0896290-7c34-4313-89db-4e3ef0737e4e",
+   "position": 3,
+   "arriveAt": "2026-12-12T14:03:06.599999Z",
+   "stayMinutes": 20,
+   "walkMinutesFromPrev": 4,
+   "walkMetersFromPrev": 329,
+   "estCostUah": 0,
+   "isFixedTime": false,
+   "place": {
+    "kind": "location",
+    "id": "34cb6ae1-d4ec-45f5-a2b1-25cf8533b403",
+    "locationId": "34cb6ae1-d4ec-45f5-a2b1-25cf8533b403",
+    "name": "Замок Річарда Левове Серце",
+    "categoryCode": "architecture",
+    "categoryName": "Архітектура",
+    "categoryIcon": "building",
+    "address": "Андріївський узвіз, 15",
+    "point": {
+     "lat": 50.4609,
+     "lng": 30.5162
+    },
+    "photoUrl": "/uploads/locations/34cb6ae1-d4ec-45f5-a2b1-25cf8533b403/serper_1.jpg",
+    "tags": [
+     "historic",
+     "hidden_gem",
+     "romantic",
+     "instagrammable"
+    ],
+    "priceLevel": 0,
+    "openingHours": "24/7",
+    "sourceUrl": null,
+    "ticketUrl": null,
+    "startsAt": null
+   }
+  }
+ ],
+ "route": [
+  [
+   30.494916,
+   50.474087
+  ],
+  [
+   30.496325,
+   50.473176
+  ],
+  [
+   30.497818,
+   50.472535
+  ],
+  [
+   30.499931,
+   50.471434
+  ],
+  [
+   30.501583,
+   50.470552
+  ],
+  [
+   30.502802,
+   50.469887
+  ],
+  [
+   30.504644,
+   50.469022
+  ],
+  [
+   30.506654,
+   50.468253
+  ],
+  [
+   30.508392,
+   50.467675
+  ],
+  [
+   30.509542,
+   50.468317
+  ],
+  [
+   30.511269,
+   50.467431
+  ],
+  [
+   30.512459,
+   50.466558
+  ],
+  [
+   30.513589,
+   50.465874
+  ],
+  [
+   30.513388,
+   50.465221
+  ],
+  [
+   30.512988,
+   50.464628
+  ],
+  [
+   30.514162,
+   50.464187
+  ],
+  [
+   30.515855,
+   50.463239
+  ],
+  [
+   30.516052,
+   50.463182
+  ],
+  [
+   30.516488,
+   50.46304
+  ],
+  [
+   30.517266,
+   50.463068
+  ],
+  [
+   30.517665,
+   50.462817
+  ],
+  [
+   30.51788,
+   50.462172
+  ],
+  [
+   30.516271,
+   50.461092
+  ]
+ ]
+}

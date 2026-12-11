@@ -1,0 +1,119 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import './tokens.css';
+
+/* Тема Tailwind/shadcn поверх токенів з tokens.css (spec §6.1) */
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--ink);
+  --color-surface: var(--surface);
+  --color-card: var(--surface-solid);
+  --color-card-foreground: var(--ink);
+  --color-popover: var(--surface-solid);
+  --color-popover-foreground: var(--ink);
+  --color-primary: var(--ink);
+  --color-primary-foreground: var(--on-dark);
+  --color-secondary: var(--accent-soft);
+  --color-secondary-foreground: var(--ink);
+  --color-muted: var(--border);
+  --color-muted-foreground: var(--ink-muted);
+  --color-accent: var(--accent-soft);
+  --color-accent-foreground: var(--ink);
+  --color-cta: var(--accent);
+  --color-cta-foreground: var(--on-dark);
+  --color-destructive: var(--danger);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-border: var(--border);
+  --color-input: var(--border);
+  --color-ring: var(--accent);
+  --color-blob-orange: var(--blob-orange);
+  --color-blob-peach: var(--blob-peach);
+  --color-blob-mint: var(--blob-mint);
+  --color-map-land: var(--map-land);
+  --color-map-park: var(--map-park);
+  --color-map-road: var(--map-road);
+  --color-map-road-light: var(--map-road-light);
+  --color-map-ink: var(--map-ink);
+  --color-map-pin: var(--map-pin);
+  --color-map-badge: var(--map-badge);
+  --color-map-glow: var(--map-glow);
+
+  --radius-sm: var(--radius-control);
+  --radius-md: var(--radius-control);
+  --radius-lg: var(--radius-control);
+  --radius-control: var(--radius-control);
+  --radius-card: var(--radius-card);
+  --radius-block: var(--radius-block);
+
+  --shadow-soft: var(--shadow-soft);
+  --shadow-soft-hover: var(--shadow-soft-hover);
+  --shadow-hero-card: var(--shadow-hero-card);
+
+  --font-heading: var(--font-heading);
+  --font-sans: var(--font-body);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background font-sans text-[15px] leading-relaxed text-foreground antialiased md:text-base;
+    min-width: 360px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading font-extrabold tracking-[-0.02em];
+  }
+
+  /* Видимий фокус кольору акценту (spec §6.1, доступність) */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Маркери й лінія маршруту Leaflet: HTML маркерів генерує divIcon, тож стилі — тут, через токени */
+@layer components {
+  .map-pin {
+    @apply grid size-8 place-items-center rounded-full border-2 border-card bg-cta font-heading text-sm font-extrabold text-cta-foreground shadow-soft;
+  }
+
+  .map-pin--active {
+    @apply scale-125 bg-primary;
+  }
+
+  .map-pin--start {
+    @apply size-5 border-[3px] border-cta bg-card;
+  }
+
+  .route-line {
+    stroke: var(--accent);
+  }
+
+  .leaflet-container {
+    @apply font-sans;
+  }
+
+  /* Стандартні тайли OSM яскраві — приглушуємо, щоб маршрут і маркери читалися першими */
+  .leaflet-tile-pane {
+    filter: saturate(0.55) brightness(1.03);
+  }
+}

@@ -1,0 +1,374 @@
+{
+ "districts": [
+  {
+   "code": "holosiivskyi",
+   "name": "Голосіївський район"
+  },
+  {
+   "code": "darnytskyi",
+   "name": "Дарницький район"
+  },
+  {
+   "code": "desnianskyi",
+   "name": "Деснянський район"
+  }
+ ],
+ "categories": [
+  {
+   "code": "architecture",
+   "name": "Архітектура",
+   "interest": "Architecture",
+   "icon": "building"
+  },
+  {
+   "code": "attraction",
+   "name": "Визначне місце",
+   "interest": "Architecture",
+   "icon": "star"
+  },
+  {
+   "code": "artwork",
+   "name": "Мистецький об'єкт",
+   "interest": "Architecture",
+   "icon": "brush"
+  },
+  {
+   "code": "viewpoint",
+   "name": "Оглядовий майданчик",
+   "interest": "Architecture",
+   "icon": "mountain"
+  },
+  {
+   "code": "arts_centre",
+   "name": "Арт-простір",
+   "interest": "Culture",
+   "icon": "palette"
+  },
+  {
+   "code": "gallery",
+   "name": "Галерея",
+   "interest": "Culture",
+   "icon": "image"
+  },
+  {
+   "code": "museum",
+   "name": "Музей",
+   "interest": "Culture",
+   "icon": "building-2"
+  },
+  {
+   "code": "theatre",
+   "name": "Театр",
+   "interest": "Culture",
+   "icon": "drama"
+  },
+  {
+   "code": "cafe",
+   "name": "Кав'ярня",
+   "interest": "Food",
+   "icon": "coffee"
+  },
+  {
+   "code": "ice_cream",
+   "name": "Морозиво",
+   "interest": "Food",
+   "icon": "ice-cream-cone"
+  },
+  {
+   "code": "restaurant",
+   "name": "Ресторан",
+   "interest": "Food",
+   "icon": "utensils"
+  },
+  {
+   "code": "landmark",
+   "name": "Історична пам'ятка",
+   "interest": "History",
+   "icon": "landmark"
+  },
+  {
+   "code": "monument",
+   "name": "Пам'ятник або меморіал",
+   "interest": "History",
+   "icon": "flag"
+  },
+  {
+   "code": "park",
+   "name": "Парк",
+   "interest": "Nature",
+   "icon": "trees"
+  },
+  {
+   "code": "nature",
+   "name": "Природне місце",
+   "interest": "Nature",
+   "icon": "leaf"
+  },
+  {
+   "code": "garden",
+   "name": "Сад або сквер",
+   "interest": "Nature",
+   "icon": "flower-2"
+  },
+  {
+   "code": "bar",
+   "name": "Бар",
+   "interest": "Nightlife",
+   "icon": "wine"
+  },
+  {
+   "code": "bowling",
+   "name": "Боулінг",
+   "interest": "Nightlife",
+   "icon": "circle-dot"
+  },
+  {
+   "code": "karaoke",
+   "name": "Караоке",
+   "interest": "Nightlife",
+   "icon": "mic"
+  },
+  {
+   "code": "escape_game",
+   "name": "Квест-кімната",
+   "interest": "Nightlife",
+   "icon": "key-round"
+  },
+  {
+   "code": "cinema",
+   "name": "Кінотеатр",
+   "interest": "Nightlife",
+   "icon": "clapperboard"
+  },
+  {
+   "code": "nightclub",
+   "name": "Нічний клуб",
+   "interest": "Nightlife",
+   "icon": "music"
+  },
+  {
+   "code": "pub",
+   "name": "Паб",
+   "interest": "Nightlife",
+   "icon": "beer"
+  },
+  {
+   "code": "entertainment",
+   "name": "Розваги",
+   "interest": "Nightlife",
+   "icon": "party-popper"
+  }
+ ],
+ "atmosphereTags": [
+  {
+   "code": "introvert",
+   "name": "Для інтровертів",
+   "inQuestionnaire": true
+  },
+  {
+   "code": "instagrammable",
+   "name": "Інстаграмно",
+   "inQuestionnaire": true
+  },
+  {
+   "code": "hidden_gem",
+   "name": "Приховані перлини",
+   "inQuestionnaire": true
+  },
+  {
+   "code": "romantic",
+   "name": "Романтично",
+   "inQuestionnaire": true
+  },
+  {
+   "code": "loud",
+   "name": "Гучно",
+   "inQuestionnaire": false
+  },
+  {
+   "code": "lively",
+   "name": "Жваво",
+   "inQuestionnaire": false
+  },
+  {
+   "code": "live_music",
+   "name": "Жива музика",
+   "inQuestionnaire": false
+  },
+  {
+   "code": "cozy",
+   "name": "Затишно",
+   "inQuestionnaire": false
+  },
+  {
+   "code": "historic",
+   "name": "Історична атмосфера",
+   "inQuestionnaire": false
+  },
+  {
+   "code": "art",
+   "name": "Мистецтво",
+   "inQuestionnaire": false
+  },
+  {
+   "code": "with_kids",
+   "name": "Можна з дітьми",
+   "inQuestionnaire": false
+  },
+  {
+   "code": "educational",
+   "name": "Пізнавально",
+   "inQuestionnaire": false
+  },
+  {
+   "code": "quiet",
+   "name": "Тихо",
+   "inQuestionnaire": false
+  }
+ ],
+ "questionnaire": {
+  "companies": [
+   {
+    "value": "Solo",
+    "label": "Сам(а)",
+    "icon": "user"
+   },
+   {
+    "value": "Couple",
+    "label": "Пара",
+    "icon": "heart"
+   },
+   {
+    "value": "Friends",
+    "label": "Друзі",
+    "icon": "users"
+   },
+   {
+    "value": "Family",
+    "label": "Сім'я з дітьми",
+    "icon": "baby"
+   }
+  ],
+  "interests": [
+   {
+    "value": "History",
+    "label": "Історичні пам'ятки",
+    "icon": "landmark"
+   },
+   {
+    "value": "Culture",
+    "label": "Культура",
+    "icon": "palette"
+   },
+   {
+    "value": "Architecture",
+    "label": "Архітектура",
+    "icon": "building-2"
+   },
+   {
+    "value": "Food",
+    "label": "Локальна кухня",
+    "icon": "utensils"
+   },
+   {
+    "value": "Nature",
+    "label": "Природа",
+    "icon": "trees"
+   },
+   {
+    "value": "Nightlife",
+    "label": "Розваги та нічне життя",
+    "icon": "party-popper"
+   }
+  ],
+  "maxInterests": 3,
+  "atmospheres": [
+   {
+    "value": "Romantic",
+    "label": "Романтика",
+    "icon": "sparkles"
+   },
+   {
+    "value": "Introvert",
+    "label": "Для інтровертів",
+    "icon": "book-open"
+   },
+   {
+    "value": "Instagrammable",
+    "label": "Інстаграмні місця",
+    "icon": "camera"
+   },
+   {
+    "value": "HiddenGem",
+    "label": "Приховані місця",
+    "icon": "gem"
+   }
+  ],
+  "budgets": [
+   {
+    "value": 0,
+    "label": "Безкоштовно",
+    "icon": "gift"
+   },
+   {
+    "value": 500,
+    "label": "До 500 ₴",
+    "icon": "coins"
+   },
+   {
+    "value": 1500,
+    "label": "До 1 500 ₴",
+    "icon": "wallet"
+   },
+   {
+    "value": 3000,
+    "label": "До 3 000 ₴",
+    "icon": "banknote"
+   },
+   {
+    "value": null,
+    "label": "Без обмежень",
+    "icon": "infinity"
+   }
+  ],
+  "durations": [
+   {
+    "value": 2,
+    "label": "2 год",
+    "icon": "clock-2"
+   },
+   {
+    "value": 4,
+    "label": "4 год",
+    "icon": "clock-4"
+   },
+   {
+    "value": 6,
+    "label": "6 год",
+    "icon": "clock-6"
+   },
+   {
+    "value": 8,
+    "label": "Цілий день",
+    "icon": "sun"
+   }
+  ],
+  "wantEvents": [
+   {
+    "value": "Yes",
+    "label": "Так",
+    "icon": "ticket"
+   },
+   {
+    "value": "Any",
+    "label": "Неважливо",
+    "icon": "shuffle"
+   },
+   {
+    "value": "No",
+    "label": "Ні",
+    "icon": "x"
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+# Оточення CityScript: docker compose up -d --build
+# Лише залежності для локальної розробки: docker compose up -d postgres osrm
+# Перед першим запуском OSRM підготуйте дані: bash osrm/prepare.sh (див. osrm/README.md)
+name: cityscript
+
+services:
+  postgres:
+    image: postgis/postgis:17-3.5
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-cityscript}
+      POSTGRES_USER: ${POSTGRES_USER:-cityscript}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Задайте POSTGRES_PASSWORD у .env}
+    ports:
+      - "${POSTGRES_HOST_PORT:-5433}:5432" # 5432 на хості часто зайнятий локальним PostgreSQL
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  # Піша маршрутизація (S-11): профіль foot, екстракт Києва з osrm/prepare.sh.
+  # Сервер від нього не залежить: без OSRM генератор переходить на фолбек «по прямій» (NFR-19).
+  osrm:
+    image: ghcr.io/project-osrm/osrm-backend:v5.27.1
+    command: osrm-routed --algorithm mld --max-table-size 200 /data/kyiv.osrm
+    restart: unless-stopped
+    volumes:
+      - ./osrm/data:/data
+    ports:
+      - "5000:5000"
+
+  server:
+    build: ./server
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__Default: Host=postgres;Port=5432;Database=${POSTGRES_DB:-cityscript};Username=${POSTGRES_USER:-cityscript};Password=${POSTGRES_PASSWORD}
+      Osrm__BaseUrl: http://osrm:5000
+      Cors__Origins__0: http://localhost:${CLIENT_PORT:-8080}
+      JWT_SIGNING_KEY: ${JWT_SIGNING_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      # Тека на хості: сюди ж пишуть фото скрипти import_curated.py і fetch_serper_photos.py
+      - ./uploads:/app/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/api/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+  client:
+    build: ./client
+    ports:
+      - "${CLIENT_PORT:-8080}:80"
+    depends_on:
+      server:
+        condition: service_healthy
+
+volumes:
+  pgdata:

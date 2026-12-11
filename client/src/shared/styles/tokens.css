@@ -1,0 +1,50 @@
+/*
+ * Дизайн-токени CityScript (spec §6.1). Єдине місце, де задаються кольори, радіуси й тіні.
+ * У компонентах hex не хардкодимо — лише класи Tailwind, підключені до цих змінних в index.css.
+ *
+ * Відповідність класам Tailwind:
+ *   bg-background (--bg), text-foreground / bg-primary (--ink), text-muted-foreground (--ink-muted),
+ *   bg-cta / text-cta (--accent, помаранчева головна дія), bg-accent (--accent-soft — у термінах shadcn
+ *   «accent» означає мʼяке підсвічування), bg-surface (--surface), border-border (--border),
+ *   rounded-control / rounded-card / rounded-block, shadow-soft / shadow-soft-hover.
+ */
+:root {
+  --bg: #f7f4ee;
+  --surface: rgb(255 255 255 / 0.8);
+  --surface-solid: #ffffff;
+  --ink: #1f3a2e;
+  --ink-muted: #6b7a72;
+  --accent: #f26b3a;
+  --accent-soft: #fde6dc;
+  --border: rgb(31 58 46 / 0.08);
+  --success: #2e9e6b;
+  --warning: #e0a526;
+  --danger: #d64545;
+  --on-dark: #ffffff;
+
+  /* Мʼякі градієнтні плями фону: помаранчевий → персиковий → мʼятний */
+  --blob-orange: rgb(242 107 58 / 0.28);
+  --blob-peach: rgb(253 196 160 / 0.45);
+  --blob-mint: rgb(152 214 186 / 0.4);
+
+  /* Декоративна картка-прев'ю маршруту на головній (HeroRoutePreviewCard) */
+  --map-land: #d8e5dc;
+  --map-park: #cce0d2;
+  --map-road: #edf3ee;
+  --map-road-light: #f4f7f4;
+  --map-ink: #1a2d26;
+  --map-pin: #e86442;
+  --map-badge: #f5d76e;
+  --map-glow: rgb(253 230 138 / 0.35);
+  --shadow-hero-card: 0 24px 60px rgb(24 41 34 / 0.08);
+
+  --radius-control: 12px;
+  --radius-card: 20px;
+  --radius-block: 28px;
+
+  --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px rgb(31 58 46 / 0.06);
+  --shadow-soft-hover: 0 2px 4px rgb(0 0 0 / 0.05), 0 14px 32px rgb(31 58 46 / 0.1);
+
+  --font-heading: 'Manrope', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}

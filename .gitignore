@@ -1,0 +1,42 @@
+# Локальні інструкції та план — не в репозиторії
+CLAUDE.md
+docs/plan.md
+
+# Секрети
+.env
+.env.*
+!.env.example
+
+# .NET
+bin/
+obj/
+*.user
+TestResults/
+
+# Node / Vite
+node_modules/
+dist/
+*.local
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Дані, що генеруються під час роботи
+uploads/
+data/overpass/
+data/serper/
+data/eval/
+data/enrich/
+osrm/data/
+
+# IDE / ОС
+.idea/
+.vs/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.log
